@@ -1,0 +1,63 @@
+{
+  "pairs": 245,
+  "ties": 102,
+  "versions": {
+    "v34": {
+      "solved": 89,
+      "by_run": {
+        "light2-v33-p1": 17,
+        "light2-v33-p2": 17,
+        "p2t-full-r1": 20,
+        "p2t-full-r2": 15,
+        "p2t-full-r3": 20
+      },
+      "no_verdict": 74,
+      "errors": {},
+      "informative_pairs": 8,
+      "correct_informative": 5,
+      "p50_seconds": 16.24,
+      "p90_seconds": 26.05
+    },
+    "v35": {
+      "solved": 90,
+      "by_run": {
+        "light2-v33-p1": 17,
+        "light2-v33-p2": 18,
+        "p2t-full-r1": 20,
+        "p2t-full-r2": 15,
+        "p2t-full-r3": 20
+      },
+      "no_verdict": 0,
+      "errors": {},
+      "informative_pairs": 8,
+      "correct_informative": 4,
+      "p50_seconds": 4.33,
+      "p90_seconds": 8.91
+    }
+  },
+  "changed_final_choice": 43,
+  "wins_v35": [
+    {
+      "run": "light2-v33-p2",
+      "task": "go-008"
+    },
+    {
+      "run": "light2-v33-p2",
+      "task": "py-005"
+    },
+    {
+      "run": "p2t-full-r2",
+      "task": "py-005"
+    }
+  ],
+  "wins_v34": [
+    {
+      "run": "light2-v33-p2",
+      "task": "php-009"
+    },
+    {
+      "run": "p2t-full-r2",
+      "task": "go-018"
+    }
+  ]
+}
